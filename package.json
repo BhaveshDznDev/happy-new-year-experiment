@@ -1,0 +1,14 @@
+{
+  "name": "happy-new-year-experiment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "New York in sand and code: a terminal whose letters fall, become sand and build the city.",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 4127 --bind 127.0.0.1",
+    "film": "node video/render.mjs film"
+  },
+  "dependencies": {
+    "puppeteer-core": "26.3.0"
+  }
+}

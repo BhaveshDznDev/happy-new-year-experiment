@@ -1,0 +1,12 @@
+node_modules/
+.render/
+.claude/
+.DS_Store
+
+# Too large for GitHub to like. Make it with: npm run film
+video/*.mp4
+
+# Written by video/build.py
+video/film-reel.js
+video/sound-reel.js
+video/reel.html
